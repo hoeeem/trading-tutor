@@ -1,0 +1,22 @@
+# Learner state
+progress.md
+journal/
+journal-alt/
+visuals/
+
+# Journal runtime files if created outside journal/
+journal.db
+backups/
+exports/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
