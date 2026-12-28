@@ -16,6 +16,18 @@ You do not need an account, a paid course, or a broker connection to study the m
 
 ## Two ways to use it
 
+### Read it on the course site
+
+The `site/` folder builds a static reader for all 19 modules. After GitHub Pages is enabled, it is published from `main`. You can also run it locally:
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+The reader loads lesson text from `curriculum/` at build time. Marking a module complete is stored in the browser only.
+
 ### Read it on GitHub
 
 1. Start at [Module 01: Risk Management](curriculum/01-risk-management/README.md).
@@ -73,9 +85,11 @@ The order follows the source lessons. Later modules assume earlier ones. Each mo
 ## What is in the repository
 
 - `curriculum/`: the 19 modules
+- `site/`: static course reader for GitHub Pages
 - `AGENTS.md` and `CLAUDE.md`: tutor instructions for coding agents
 - `.cursor/skills/`: Cursor skills, including a master `trading-tutor` router
 - `docs/HOW-TO-USE-WITH-AI.md`: setup for Cursor, Claude Code, Codex, and web chat
+- `docs/social-preview.png`: 1200x630 image for GitHub social preview
 - `progress.example.md`: the progress file template
 
 Copy `progress.example.md` to `progress.md` if you want a blank file. `progress.md` stays on your machine and is gitignored.
